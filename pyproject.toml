@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-poison-kit"
+version = "0.1.0"
+description = "Inspect and evaluate budgeted document quarantine for retrieval systems"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+ragpk = "ragpk.cli:main"
+
+[tool.setuptools]
+packages = ["ragpk"]
