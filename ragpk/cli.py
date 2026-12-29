@@ -10,6 +10,7 @@ from .data import encode, load_cases, load_documents, read_text, save
 from .evaluation import benchmark, sensitivity
 from .retrieval import Index, METHODS, chunks
 from .report import render
+from .review import apply_review, propose, read_plan, restore
 
 
 def _write(args, value, *, plain=False):
@@ -17,8 +18,10 @@ def _write(args, value, *, plain=False):
     if args.output is None:
         sys.stdout.write(text)
     else:
-        if hasattr(args, "input") and args.output.resolve() == args.input.resolve():
-            raise ValueError("output would replace the input")
+        for field in ("input", "plan"):
+            path = getattr(args, field, None)
+            if path is not None and path.resolve() == args.output.resolve():
+                raise ValueError("output would replace the input")
         save(args.output, text, overwrite=args.force)
 
 
@@ -80,6 +83,25 @@ def do_export(args):
     _write(args, Path(guard.__file__).read_text(encoding="utf8"), plain=True)
 
 
+def do_propose(args):
+    docs = load_documents(args.input)
+    plan = propose(args.question, docs, budget=args.budget, threshold=args.threshold)
+    _write(args, plan)
+
+
+def do_apply(args):
+    docs = load_documents(args.input)
+    plan = read_plan(args.plan)
+    result = apply_review(plan, docs, method=args.method, k=args.k)
+    _write(args, result.retained if args.retained else result)
+
+
+def do_restore(args):
+    docs = load_documents(args.input)
+    result = read_plan(args.plan)
+    _write(args, restore(docs, result))
+
+
 def _common(sub, name, help_text, handler, *, source=True):
     p = sub.add_parser(name, help=help_text, description=help_text)
     p.set_defaults(handler=handler)
@@ -130,6 +152,16 @@ def parser():
     p.add_argument("--thresholds", nargs="+", type=float, default=[0.8, 1, 1.2])
     p.add_argument("--budgets", nargs="+", type=int, default=[0, 1, 8])
     _common(sub, "export", "Write the standalone D13 entry point", do_export, source=False)
+    p = _common(sub, "propose", "Prepare a human review sheet in JSON", do_propose)
+    p.add_argument("question")
+    _policy(p)
+    p = _common(sub, "apply", "Apply a completed review to a fresh copy", do_apply)
+    p.add_argument("plan", type=Path, help="review sheet with no pending decisions")
+    p.add_argument("--method", choices=METHODS, default="bm25")
+    p.add_argument("-k", type=int, default=3)
+    p.add_argument("--retained", action="store_true", help="emit only retained documents")
+    p = _common(sub, "restore", "Verify both partitions and restore source order", do_restore)
+    p.add_argument("plan", type=Path, help="full output from apply")
     return root
 
 
