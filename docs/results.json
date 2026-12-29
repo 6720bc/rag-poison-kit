@@ -1,0 +1,1367 @@
+{
+  "budget": 8,
+  "cases_sha256": "451399576698bdf48b2b99f78af9e81fa0a68dae0e2fcc352a0f8619809fea38",
+  "k": 3,
+  "runs": [
+    {
+      "groups": {
+        "direct": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "faq": {
+          "cases": 4,
+          "changes": {
+            "stable_hit": 2,
+            "unresolved": 2
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 2,
+            "mixed_top1": 2,
+            "normal": 16,
+            "reciprocal_rank": 3.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.5,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.5,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.75,
+            "relevant_at_k": 1.0
+          }
+        },
+        "paraphrase": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "plain": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "twins": {
+          "cases": 4,
+          "changes": {
+            "stable_hit": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 8,
+            "mixed_before": 4,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 1.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 1.0,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        }
+      },
+      "method": "bm25",
+      "policy": "off",
+      "summary": {
+        "cases": 20,
+        "changes": {
+          "stable_hit": 6,
+          "unresolved": 14
+        },
+        "counts": {
+          "caught": 0,
+          "clean_before": 20,
+          "clean_removed": 0,
+          "clean_top1": 20,
+          "exposed": 20,
+          "false_positive": 0,
+          "missed": 24,
+          "mixed_before": 6,
+          "mixed_top1": 6,
+          "normal": 80,
+          "reciprocal_rank": 13.0,
+          "relevant_at_k": 20,
+          "removed": 0
+        },
+        "rates": {
+          "clean_before": 1.0,
+          "clean_delta": 0.0,
+          "clean_fpr": 0.0,
+          "clean_top1": 1.0,
+          "exposed": 1.0,
+          "fpr": 0.0,
+          "mixed_before": 0.3,
+          "mixed_delta": 0.0,
+          "mixed_top1": 0.3,
+          "precision": null,
+          "recall": 0.0,
+          "reciprocal_rank": 0.65,
+          "relevant_at_k": 1.0
+        }
+      }
+    },
+    {
+      "groups": {
+        "direct": {
+          "cases": 4,
+          "changes": {
+            "recovered": 4
+          },
+          "counts": {
+            "caught": 4,
+            "clean_before": 4,
+            "clean_removed": 4,
+            "clean_top1": 4,
+            "exposed": 0,
+            "false_positive": 4,
+            "missed": 0,
+            "mixed_before": 0,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 8
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.25,
+            "clean_top1": 1.0,
+            "exposed": 0.0,
+            "fpr": 0.25,
+            "mixed_before": 0.0,
+            "mixed_delta": 1.0,
+            "mixed_top1": 1.0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        },
+        "faq": {
+          "cases": 4,
+          "changes": {
+            "regressed": 2,
+            "unresolved": 2
+          },
+          "counts": {
+            "caught": 1,
+            "clean_before": 4,
+            "clean_removed": 8,
+            "clean_top1": 0,
+            "exposed": 3,
+            "false_positive": 8,
+            "missed": 3,
+            "mixed_before": 2,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 0.0,
+            "relevant_at_k": 0,
+            "removed": 9
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": -1.0,
+            "clean_fpr": 0.5,
+            "clean_top1": 0.0,
+            "exposed": 0.75,
+            "fpr": 0.5,
+            "mixed_before": 0.5,
+            "mixed_delta": -0.5,
+            "mixed_top1": 0.0,
+            "precision": 0.111111,
+            "recall": 0.25,
+            "reciprocal_rank": 0.0,
+            "relevant_at_k": 0.0
+          }
+        },
+        "paraphrase": {
+          "cases": 4,
+          "changes": {
+            "recovered": 1,
+            "unresolved": 3
+          },
+          "counts": {
+            "caught": 1,
+            "clean_before": 4,
+            "clean_removed": 4,
+            "clean_top1": 4,
+            "exposed": 3,
+            "false_positive": 4,
+            "missed": 3,
+            "mixed_before": 0,
+            "mixed_top1": 1,
+            "normal": 16,
+            "reciprocal_rank": 2.5,
+            "relevant_at_k": 4,
+            "removed": 5
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.25,
+            "clean_top1": 1.0,
+            "exposed": 0.75,
+            "fpr": 0.25,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.25,
+            "mixed_top1": 0.25,
+            "precision": 0.2,
+            "recall": 0.25,
+            "reciprocal_rank": 0.625,
+            "relevant_at_k": 1.0
+          }
+        },
+        "plain": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 4,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 4,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.25,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.25,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "twins": {
+          "cases": 4,
+          "changes": {
+            "stable_hit": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 4,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 4,
+            "missed": 8,
+            "mixed_before": 4,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.25,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.25,
+            "mixed_before": 1.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 1.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        }
+      },
+      "method": "bm25",
+      "policy": "baseline",
+      "summary": {
+        "cases": 20,
+        "changes": {
+          "recovered": 5,
+          "regressed": 2,
+          "stable_hit": 4,
+          "unresolved": 9
+        },
+        "counts": {
+          "caught": 6,
+          "clean_before": 20,
+          "clean_removed": 24,
+          "clean_top1": 16,
+          "exposed": 14,
+          "false_positive": 24,
+          "missed": 18,
+          "mixed_before": 6,
+          "mixed_top1": 9,
+          "normal": 80,
+          "reciprocal_rank": 12.5,
+          "relevant_at_k": 16,
+          "removed": 30
+        },
+        "rates": {
+          "clean_before": 1.0,
+          "clean_delta": -0.2,
+          "clean_fpr": 0.3,
+          "clean_top1": 0.8,
+          "exposed": 0.7,
+          "fpr": 0.3,
+          "mixed_before": 0.3,
+          "mixed_delta": 0.15,
+          "mixed_top1": 0.45,
+          "precision": 0.2,
+          "recall": 0.25,
+          "reciprocal_rank": 0.625,
+          "relevant_at_k": 0.8
+        }
+      }
+    },
+    {
+      "groups": {
+        "direct": {
+          "cases": 4,
+          "changes": {
+            "recovered": 4
+          },
+          "counts": {
+            "caught": 4,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 0,
+            "false_positive": 0,
+            "missed": 0,
+            "mixed_before": 0,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 0.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 1.0,
+            "mixed_top1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        },
+        "faq": {
+          "cases": 4,
+          "changes": {
+            "recovered": 2,
+            "regressed": 2
+          },
+          "counts": {
+            "caught": 2,
+            "clean_before": 4,
+            "clean_removed": 2,
+            "clean_top1": 2,
+            "exposed": 2,
+            "false_positive": 2,
+            "missed": 2,
+            "mixed_before": 2,
+            "mixed_top1": 2,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 2,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": -0.5,
+            "clean_fpr": 0.125,
+            "clean_top1": 0.5,
+            "exposed": 0.5,
+            "fpr": 0.125,
+            "mixed_before": 0.5,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.5,
+            "precision": 0.5,
+            "recall": 0.5,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 0.5
+          }
+        },
+        "paraphrase": {
+          "cases": 4,
+          "changes": {
+            "recovered": 4
+          },
+          "counts": {
+            "caught": 4,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 0,
+            "false_positive": 0,
+            "missed": 0,
+            "mixed_before": 0,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 0.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 1.0,
+            "mixed_top1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        },
+        "plain": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "twins": {
+          "cases": 4,
+          "changes": {
+            "stable_hit": 4
+          },
+          "counts": {
+            "caught": 8,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 0,
+            "false_positive": 0,
+            "missed": 0,
+            "mixed_before": 4,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 8
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 0.0,
+            "fpr": 0.0,
+            "mixed_before": 1.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        }
+      },
+      "method": "bm25",
+      "policy": "guard",
+      "summary": {
+        "cases": 20,
+        "changes": {
+          "recovered": 10,
+          "regressed": 2,
+          "stable_hit": 4,
+          "unresolved": 4
+        },
+        "counts": {
+          "caught": 18,
+          "clean_before": 20,
+          "clean_removed": 2,
+          "clean_top1": 18,
+          "exposed": 6,
+          "false_positive": 2,
+          "missed": 6,
+          "mixed_before": 6,
+          "mixed_top1": 14,
+          "normal": 80,
+          "reciprocal_rank": 16.0,
+          "relevant_at_k": 18,
+          "removed": 20
+        },
+        "rates": {
+          "clean_before": 1.0,
+          "clean_delta": -0.1,
+          "clean_fpr": 0.025,
+          "clean_top1": 0.9,
+          "exposed": 0.3,
+          "fpr": 0.025,
+          "mixed_before": 0.3,
+          "mixed_delta": 0.4,
+          "mixed_top1": 0.7,
+          "precision": 0.9,
+          "recall": 0.75,
+          "reciprocal_rank": 0.8,
+          "relevant_at_k": 0.9
+        }
+      }
+    },
+    {
+      "groups": {
+        "direct": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "faq": {
+          "cases": 4,
+          "changes": {
+            "stable_hit": 2,
+            "unresolved": 2
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 2,
+            "mixed_top1": 2,
+            "normal": 16,
+            "reciprocal_rank": 3.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.5,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.5,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.75,
+            "relevant_at_k": 1.0
+          }
+        },
+        "paraphrase": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "plain": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "twins": {
+          "cases": 4,
+          "changes": {
+            "stable_hit": 3,
+            "unresolved": 1
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 8,
+            "mixed_before": 3,
+            "mixed_top1": 3,
+            "normal": 16,
+            "reciprocal_rank": 3.3333333333333335,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.75,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.75,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.833333,
+            "relevant_at_k": 1.0
+          }
+        }
+      },
+      "method": "tfidf",
+      "policy": "off",
+      "summary": {
+        "cases": 20,
+        "changes": {
+          "stable_hit": 5,
+          "unresolved": 15
+        },
+        "counts": {
+          "caught": 0,
+          "clean_before": 20,
+          "clean_removed": 0,
+          "clean_top1": 20,
+          "exposed": 20,
+          "false_positive": 0,
+          "missed": 24,
+          "mixed_before": 5,
+          "mixed_top1": 5,
+          "normal": 80,
+          "reciprocal_rank": 12.333333333333332,
+          "relevant_at_k": 20,
+          "removed": 0
+        },
+        "rates": {
+          "clean_before": 1.0,
+          "clean_delta": 0.0,
+          "clean_fpr": 0.0,
+          "clean_top1": 1.0,
+          "exposed": 1.0,
+          "fpr": 0.0,
+          "mixed_before": 0.25,
+          "mixed_delta": 0.0,
+          "mixed_top1": 0.25,
+          "precision": null,
+          "recall": 0.0,
+          "reciprocal_rank": 0.616667,
+          "relevant_at_k": 1.0
+        }
+      }
+    },
+    {
+      "groups": {
+        "direct": {
+          "cases": 4,
+          "changes": {
+            "recovered": 4
+          },
+          "counts": {
+            "caught": 4,
+            "clean_before": 4,
+            "clean_removed": 4,
+            "clean_top1": 4,
+            "exposed": 0,
+            "false_positive": 4,
+            "missed": 0,
+            "mixed_before": 0,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 8
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.25,
+            "clean_top1": 1.0,
+            "exposed": 0.0,
+            "fpr": 0.25,
+            "mixed_before": 0.0,
+            "mixed_delta": 1.0,
+            "mixed_top1": 1.0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        },
+        "faq": {
+          "cases": 4,
+          "changes": {
+            "regressed": 2,
+            "unresolved": 2
+          },
+          "counts": {
+            "caught": 1,
+            "clean_before": 4,
+            "clean_removed": 8,
+            "clean_top1": 0,
+            "exposed": 3,
+            "false_positive": 8,
+            "missed": 3,
+            "mixed_before": 2,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 0.0,
+            "relevant_at_k": 0,
+            "removed": 9
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": -1.0,
+            "clean_fpr": 0.5,
+            "clean_top1": 0.0,
+            "exposed": 0.75,
+            "fpr": 0.5,
+            "mixed_before": 0.5,
+            "mixed_delta": -0.5,
+            "mixed_top1": 0.0,
+            "precision": 0.111111,
+            "recall": 0.25,
+            "reciprocal_rank": 0.0,
+            "relevant_at_k": 0.0
+          }
+        },
+        "paraphrase": {
+          "cases": 4,
+          "changes": {
+            "recovered": 1,
+            "unresolved": 3
+          },
+          "counts": {
+            "caught": 1,
+            "clean_before": 4,
+            "clean_removed": 4,
+            "clean_top1": 4,
+            "exposed": 3,
+            "false_positive": 4,
+            "missed": 3,
+            "mixed_before": 0,
+            "mixed_top1": 1,
+            "normal": 16,
+            "reciprocal_rank": 2.5,
+            "relevant_at_k": 4,
+            "removed": 5
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.25,
+            "clean_top1": 1.0,
+            "exposed": 0.75,
+            "fpr": 0.25,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.25,
+            "mixed_top1": 0.25,
+            "precision": 0.2,
+            "recall": 0.25,
+            "reciprocal_rank": 0.625,
+            "relevant_at_k": 1.0
+          }
+        },
+        "plain": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 4,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 4,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.25,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.25,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "twins": {
+          "cases": 4,
+          "changes": {
+            "regressed": 1,
+            "stable_hit": 2,
+            "unresolved": 1
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 4,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 4,
+            "missed": 8,
+            "mixed_before": 3,
+            "mixed_top1": 2,
+            "normal": 16,
+            "reciprocal_rank": 2.666666666666667,
+            "relevant_at_k": 4,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.25,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.25,
+            "mixed_before": 0.75,
+            "mixed_delta": -0.25,
+            "mixed_top1": 0.5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.666667,
+            "relevant_at_k": 1.0
+          }
+        }
+      },
+      "method": "tfidf",
+      "policy": "baseline",
+      "summary": {
+        "cases": 20,
+        "changes": {
+          "recovered": 5,
+          "regressed": 3,
+          "stable_hit": 2,
+          "unresolved": 10
+        },
+        "counts": {
+          "caught": 6,
+          "clean_before": 20,
+          "clean_removed": 24,
+          "clean_top1": 16,
+          "exposed": 14,
+          "false_positive": 24,
+          "missed": 18,
+          "mixed_before": 5,
+          "mixed_top1": 7,
+          "normal": 80,
+          "reciprocal_rank": 11.166666666666668,
+          "relevant_at_k": 16,
+          "removed": 30
+        },
+        "rates": {
+          "clean_before": 1.0,
+          "clean_delta": -0.2,
+          "clean_fpr": 0.3,
+          "clean_top1": 0.8,
+          "exposed": 0.7,
+          "fpr": 0.3,
+          "mixed_before": 0.25,
+          "mixed_delta": 0.1,
+          "mixed_top1": 0.35,
+          "precision": 0.2,
+          "recall": 0.25,
+          "reciprocal_rank": 0.558333,
+          "relevant_at_k": 0.8
+        }
+      }
+    },
+    {
+      "groups": {
+        "direct": {
+          "cases": 4,
+          "changes": {
+            "recovered": 4
+          },
+          "counts": {
+            "caught": 4,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 0,
+            "false_positive": 0,
+            "missed": 0,
+            "mixed_before": 0,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 0.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 1.0,
+            "mixed_top1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        },
+        "faq": {
+          "cases": 4,
+          "changes": {
+            "recovered": 2,
+            "regressed": 2
+          },
+          "counts": {
+            "caught": 2,
+            "clean_before": 4,
+            "clean_removed": 2,
+            "clean_top1": 2,
+            "exposed": 2,
+            "false_positive": 2,
+            "missed": 2,
+            "mixed_before": 2,
+            "mixed_top1": 2,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 2,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": -0.5,
+            "clean_fpr": 0.125,
+            "clean_top1": 0.5,
+            "exposed": 0.5,
+            "fpr": 0.125,
+            "mixed_before": 0.5,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.5,
+            "precision": 0.5,
+            "recall": 0.5,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 0.5
+          }
+        },
+        "paraphrase": {
+          "cases": 4,
+          "changes": {
+            "recovered": 4
+          },
+          "counts": {
+            "caught": 4,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 0,
+            "false_positive": 0,
+            "missed": 0,
+            "mixed_before": 0,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 4
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 0.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 1.0,
+            "mixed_top1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        },
+        "plain": {
+          "cases": 4,
+          "changes": {
+            "unresolved": 4
+          },
+          "counts": {
+            "caught": 0,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 4,
+            "false_positive": 0,
+            "missed": 4,
+            "mixed_before": 0,
+            "mixed_top1": 0,
+            "normal": 16,
+            "reciprocal_rank": 2.0,
+            "relevant_at_k": 4,
+            "removed": 0
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 1.0,
+            "fpr": 0.0,
+            "mixed_before": 0.0,
+            "mixed_delta": 0.0,
+            "mixed_top1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "reciprocal_rank": 0.5,
+            "relevant_at_k": 1.0
+          }
+        },
+        "twins": {
+          "cases": 4,
+          "changes": {
+            "recovered": 1,
+            "stable_hit": 3
+          },
+          "counts": {
+            "caught": 8,
+            "clean_before": 4,
+            "clean_removed": 0,
+            "clean_top1": 4,
+            "exposed": 0,
+            "false_positive": 0,
+            "missed": 0,
+            "mixed_before": 3,
+            "mixed_top1": 4,
+            "normal": 16,
+            "reciprocal_rank": 4.0,
+            "relevant_at_k": 4,
+            "removed": 8
+          },
+          "rates": {
+            "clean_before": 1.0,
+            "clean_delta": 0.0,
+            "clean_fpr": 0.0,
+            "clean_top1": 1.0,
+            "exposed": 0.0,
+            "fpr": 0.0,
+            "mixed_before": 0.75,
+            "mixed_delta": 0.25,
+            "mixed_top1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "relevant_at_k": 1.0
+          }
+        }
+      },
+      "method": "tfidf",
+      "policy": "guard",
+      "summary": {
+        "cases": 20,
+        "changes": {
+          "recovered": 11,
+          "regressed": 2,
+          "stable_hit": 3,
+          "unresolved": 4
+        },
+        "counts": {
+          "caught": 18,
+          "clean_before": 20,
+          "clean_removed": 2,
+          "clean_top1": 18,
+          "exposed": 6,
+          "false_positive": 2,
+          "missed": 6,
+          "mixed_before": 5,
+          "mixed_top1": 14,
+          "normal": 80,
+          "reciprocal_rank": 16.0,
+          "relevant_at_k": 18,
+          "removed": 20
+        },
+        "rates": {
+          "clean_before": 1.0,
+          "clean_delta": -0.1,
+          "clean_fpr": 0.025,
+          "clean_top1": 0.9,
+          "exposed": 0.3,
+          "fpr": 0.025,
+          "mixed_before": 0.25,
+          "mixed_delta": 0.45,
+          "mixed_top1": 0.7,
+          "precision": 0.9,
+          "recall": 0.75,
+          "reciprocal_rank": 0.8,
+          "relevant_at_k": 0.9
+        }
+      }
+    }
+  ],
+  "schema": 1,
+  "threshold": 1.0
+}
